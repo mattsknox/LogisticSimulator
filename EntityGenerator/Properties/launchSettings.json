@@ -1,8 +1,8 @@
 {
   "profiles": {
-    "DataSimulator": {
+    "FunctionApp1": {
       "commandName": "Project",
-      "commandLineArgs": "--port 7143",
+      "commandLineArgs": "--port 7025",
       "launchBrowser": false
     }
   }
