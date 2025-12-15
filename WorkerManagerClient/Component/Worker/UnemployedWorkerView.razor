@@ -1,0 +1,13 @@
+﻿@namespace WorkerManagerClient.Component
+<h3>UnemployedWorkerView</h3>
+<button class="btn btn-primary" @onclick="GetWorkers">
+    Get Workers
+</button>
+<div>
+    @foreach (var worker in UnemployedWorkers)
+    {
+        <div class="worker-display">
+            <WorkerView Worker="worker" />
+        </div>
+    }
+</div>

@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataSimulator", "EntityGene
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModelLibrary", "ModelLibrary\ModelLibrary.csproj", "{EB347269-9DF8-45FA-845D-E221E01CD2E0}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkerManagerClient", "WorkerManagerClient\WorkerManagerClient.csproj", "{A79EFD12-199C-4A34-822C-912D3BD89B29}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{EB347269-9DF8-45FA-845D-E221E01CD2E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EB347269-9DF8-45FA-845D-E221E01CD2E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EB347269-9DF8-45FA-845D-E221E01CD2E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A79EFD12-199C-4A34-822C-912D3BD89B29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A79EFD12-199C-4A34-822C-912D3BD89B29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A79EFD12-199C-4A34-822C-912D3BD89B29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A79EFD12-199C-4A34-822C-912D3BD89B29}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
